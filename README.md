@@ -36,14 +36,12 @@ Das Repository ist derzeit privat.
 | Systemintegration und Administration | Windows Server, Active Directory, Gruppenrichtlinien, DHCP/DNS, PowerShell, Hyper-V · Linux · TCP/IP, VPN, Firewalls |
 | Werkzeuge und Tests | Git, Maven, Docker Compose, JUnit, Testcontainers, Vitest, Playwright |
 
-Windows Server und Active Directory habe ich im Studium in einer Laborumgebung eingerichtet und betrieben.
-
 ## Projekte
 
 | Projekt | Worum es geht | Mein Anteil |
 |---|---|---|
-| [RaumVerwaltung](https://github.com/isham002/RaumVerwaltung) | Desktop-Anwendung zur Stunden- und Vertretungsplanung für Schulen (Java, JavaFX, Hibernate, PostgreSQL) | JavaFX-Oberfläche nach MVVM: Stundenplan-Editor, Vertretungsansicht, Schülerportal · Zweierteam |
-| [Vokabeltrainer](https://github.com/isham002/vokabeltrainer) | Lern-App mit Kamera-Import und Gamification (Flutter, Firebase, Google ML Kit) | Texterkennung und Offline-Übersetzung, XP-System und Bestenliste · Dreierteam |
+| [RaumVerwaltung](https://github.com/isham002/RaumVerwaltung) | Desktop-Anwendung zur Stunden- und Vertretungsplanung für Schulen (Java, JavaFX, Hibernate, PostgreSQL) | JavaFX-Oberfläche nach MVVM: Stundenplan-Editor, Vertretungsansicht, Schülerportal |
+| [Vokabeltrainer](https://github.com/isham002/vokabeltrainer) | Lern-App mit Kamera-Import und Gamification (Flutter, Firebase, Google ML Kit) | Texterkennung und Offline-Übersetzung, XP-System und Bestenliste |
 
 ## Kontakt
 
